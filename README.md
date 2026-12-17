@@ -43,14 +43,10 @@ ifsp-ttec-2026/
 │
 ├── 📁 Tópico 0 - Informacoes Gerais/
 │   ├── README.md                                             # Ementa, corpo docente, critérios de avaliação e notas
-│   └── cont01_apresentacao.pdf                               # Slides oficiais — Apresentação da Disciplina
 │
 ├── 📁 Tópico 1 - TTEC/                                       # Módulo 1: Rust e Concorrência
 │   ├── README.md                                             # Panorama do módulo de Rust, Ownership e BDD
 │   ├── 📁 Material de Apoio/
-│   │   ├── cont01_apresentacao.pdf                           # Slides oficiais — Apresentação da Disciplina
-│   │   ├── cont02_rust_parte1.pdf                            # Slides oficiais — Aula 01: Rust Parte 1
-│   │   ├── cont02_rust_parte2.pdf                            # Slides oficiais — Aula 02: Rust Parte 2
 │   │   ├── codigos-fonte.zip                                 # Pacote original compactado dos códigos de aula
 │   │   ├── 📁 codigos-fonte/                                 # Exemplos práticos do docente (01.rs a 33.rs e aleatorio)
 │   │   ├── setup_ambiente.md
@@ -73,7 +69,6 @@ ifsp-ttec-2026/
 ├── 📁 Tópico 3 - Redes de Proteinas e Cancer/                 # Módulo 3: Ciência de Redes e Bioinformática
 │   ├── README.md                                             # Teoria de redes biológicas, interactomas e robustez a falhas
 │   ├── 📁 Material de Apoio/
-│   │   ├── Redes de Proteínas e Cancer - Ataque Resiliencia e Alvos.pdf # Slides da palestra Prof. Carlão Ramos
 │   │   ├── Atividade.ipynb                                   # Notebook de partida disponibilizado pelo docente
 │   │   ├── input.zip                                         # Pacote de dados brutos compactados
 │   │   └── 📁 input/                                         # Redes de pathways (DNA Repair, etc.) e canonical_drivers.txt
@@ -162,3 +157,5 @@ python avaliacao_ramos.py
 
 - **Rafael Feltrim** ([GitHub](https://github.com/RaFeltrim)) — IFSP Câmpus São Carlos
 - **Gustavo Gomes Contiero** — IFSP Câmpus São Carlos
+
+> Material original do professor (slides em PDF) não é distribuído neste repositório público; fica preservado em repositório privado. Aqui ficam implementação, PoCs e anotações próprias.
